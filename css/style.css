@@ -1,0 +1,116 @@
+/* Animations uniquement : la mise en page est gérée par Tailwind CSS */
+
+/* Police Artega : déposer le fichier dans assets/fonts/ (voir LISEZMOI.txt).
+   Sans fichier, le navigateur utilise Poppins à la place. */
+@font-face {
+  font-family: "Artega";
+  src:
+    url("../assets/fonts/Artega.woff2") format("woff2"),
+    url("../assets/fonts/Artega.otf") format("opentype"),
+    url("../assets/fonts/Artega.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* Apparition fluide des éléments quand on arrive sur leur section.
+   Le fill-mode "backwards" évite de bloquer les effets de survol (scale...) après l'animation. */
+@keyframes revealIn {
+  from {
+    opacity: 0;
+    transform: translateY(28px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+.js .reveal:not(.in) {
+  opacity: 0;
+  transform: translateY(28px);
+}
+.reveal.in {
+  animation: revealIn 0.8s cubic-bezier(0.2, 0.7, 0.2, 1) backwards;
+  animation-delay: var(--d, 0ms);
+}
+
+/* Apparition du hero au chargement */
+@keyframes heroIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+.hero-in {
+  opacity: 0;
+  animation: heroIn 0.7s cubic-bezier(0.2, 0.7, 0.2, 1) forwards;
+  animation-delay: var(--d, 0ms);
+}
+
+/* Apparition des cartes de chiffres */
+@keyframes statIn {
+  from {
+    opacity: 0;
+    transform: translateY(16px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+.stat:not(.visible) {
+  opacity: 0;
+}
+.stat.visible {
+  animation: statIn 0.6s ease-out backwards;
+}
+
+/* Ouverture du menu mobile */
+@keyframes menuIn {
+  from {
+    opacity: 0;
+    transform: translateY(-8px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+#mobile-menu.open {
+  animation: menuIn 0.25s ease-out;
+}
+
+/* Pulsation du bouton WhatsApp */
+@keyframes waPulse {
+  0% {
+    box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.55);
+  }
+  70% {
+    box-shadow: 0 0 0 16px rgba(37, 211, 102, 0);
+  }
+  100% {
+    box-shadow: 0 0 0 0 rgba(37, 211, 102, 0);
+  }
+}
+.wa-pulse {
+  animation: waPulse 2.4s infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+  .hero-in,
+  .stat:not(.visible),
+  .js .reveal:not(.in) {
+    opacity: 1;
+    transform: none;
+  }
+}

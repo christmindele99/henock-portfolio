@@ -1,0 +1,33 @@
+tu me cree un portfolio pour presenter un specialiste marketing digital
+
+qu'il ait les sections (compétences, nombre de projet realise, projets, hero, a propos, bouton telecharger mon CV, bouton voir mes projets, compétences personnels)
+
+les couleurs (blanc, bleu ciel, noir) bleu ciel couleur d'accent
+
+information de la personne : 
+NOM : Henock Mindele
+Spécialiste en Marketing digital (SMD en sigle)
+graphiste designer junior
+
+polices Poppins et une police tres proche de aurey je crois (une police script je crois) (la police aussi en script sera la police d'accent pas une police qui sera utilisé dans toutes les sections)
+
+la pharse d'acchrose et a propos je te laisse generer ça
+
+et je t'envoie la capture de son CV pour completer certaines informationss sur ces compétences, a propos etc
+
+utilise ces technologies (HMTL5, TailwindCSS, css et JavaScript) meme le responsive utilise toujours tailwindcss que le site s'adapte à different type d'ecran
+
+dans la parti projet realisée au fait ça sera Trois boutons juste apres le hero section (Projets realiseé, Entreprise accompagner, Experience) ces bouton seront de container avec des chiffres et ces chiffes seront animer en commencant de 00 jusqu'à atteindre le chiffre determiner
+
+le css tu l'utilise juste pour les animations
+
+tu m'envoie tout les fichiers dans le dossier zip
+
+je te laisse le desing, la disposition et le reste des autres elements à ta charge, fais-moi un site professionnel, qui vend correctement la personne et qui seduit le public 
+
+utilise le menu buerger pour les bouton de nav mais que ça soit prepre et coherent
+
+et mets aussi le bouton WhatsApp en fix meme si on scroll le bouton reste fixe en dessou au coin à droite (pour rediriger vers WhatsApp)
+
+
+les liens sociuaux mets : facebook, instagramm, YouTube, linkedin

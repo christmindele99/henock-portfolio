@@ -1,0 +1,1352 @@
+<!doctype html>
+<html lang="fr" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Henock Mindele | Spécialiste en Marketing Digital à Kinshasa</title>
+    <meta
+      name="description"
+      content="Henock Mindele, spécialiste en marketing digital (SMD) et graphiste designer junior à Kinshasa."
+    />
+
+    <!-- Applique le thème avant l'affichage pour éviter un flash -->
+    <script>
+      document.documentElement.classList.add("js");
+      try {
+        const saved = localStorage.getItem("theme");
+        if (
+          saved === "dark" ||
+          (!saved && window.matchMedia("(prefers-color-scheme: dark)").matches)
+        ) {
+          document.documentElement.classList.add("dark");
+        }
+      } catch (e) {}
+    </script>
+
+    <!-- Favicon (onglet du navigateur) : cercle bleu avec HM en blanc -->
+    <link
+      rel="icon"
+      type="image/svg+xml"
+      href="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%2064%2064%22%3E%3Ccircle%20cx=%2232%22%20cy=%2232%22%20r=%2232%22%20fill=%22%2338bdf8%22/%3E%3Cg%20fill=%22none%22%20stroke=%22%23fff%22%20stroke-width=%225%22%3E%3Cpath%20d=%22M14.5%2020V44M27.5%2020V44M14.5%2032H27.5%22/%3E%3Cpath%20d=%22M34.5%2044V20L41.5%2034L48.5%2020V44%22%20stroke-linejoin=%22miter%22/%3E%3C/g%3E%3C/svg%3E"
+    />
+    <link rel="icon" href="favicon.ico" sizes="32x32" />
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="192x192"
+      href="assets/img/favicon.png"
+    />
+    <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            fontFamily: {
+              sans: ["Poppins", "ui-sans-serif", "system-ui", "sans-serif"],
+              accent: ["Artega", "Poppins", "sans-serif"],
+            },
+            colors: { ciel: { DEFAULT: "#38bdf8", dark: "#0284c7" } },
+          },
+        },
+      };
+    </script>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+
+  <body
+    class="bg-white font-sans text-black antialiased dark:bg-black dark:text-white"
+  >
+    <!-- ============ HEADER ============ -->
+    <header
+      id="header"
+      class="fixed inset-x-0 top-0 z-40 border-b border-neutral-200 bg-white/85 backdrop-blur dark:border-white/10 dark:bg-black/85"
+    >
+      <div
+        class="mx-auto flex h-16 max-w-6xl items-center justify-between px-5 md:px-8"
+      >
+        <a
+          href="#accueil"
+          class="font-accent text-lg font-semibold md:text-xl"
+          aria-label="Accueil"
+          >Henock</a
+        >
+
+        <nav
+          class="hidden items-center gap-8 text-sm font-medium lg:flex"
+          aria-label="Navigation principale"
+        >
+          <a
+            href="#accueil"
+            class="transition hover:text-ciel-dark dark:hover:text-ciel"
+            >Accueil</a
+          >
+          <a
+            href="#a-propos"
+            class="transition hover:text-ciel-dark dark:hover:text-ciel"
+            >À propos</a
+          >
+          <a
+            href="#competences"
+            class="transition hover:text-ciel-dark dark:hover:text-ciel"
+            >Compétences</a
+          >
+          <a
+            href="#outils"
+            class="transition hover:text-ciel-dark dark:hover:text-ciel"
+            >Outils</a
+          >
+          <a
+            href="#projets"
+            class="transition hover:text-ciel-dark dark:hover:text-ciel"
+            >Projets</a
+          >
+          <a
+            href="#contact"
+            class="rounded-full bg-ciel px-5 py-2 font-semibold text-black transition hover:bg-black hover:text-white dark:hover:bg-white dark:hover:text-black"
+            >Me contacter</a
+          >
+        </nav>
+
+        <div class="flex items-center gap-2">
+          <!-- Mode clair / sombre -->
+          <button
+            id="theme-toggle"
+            type="button"
+            class="flex h-10 w-10 items-center justify-center rounded-full border border-neutral-300 transition hover:border-ciel dark:border-white/20"
+            aria-label="Changer de thème"
+          >
+            <svg
+              class="h-5 w-5 dark:hidden"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z" />
+            </svg>
+            <svg
+              class="hidden h-5 w-5 dark:block"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <circle cx="12" cy="12" r="4" />
+              <path
+                d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"
+              />
+            </svg>
+          </button>
+
+          <!-- Burger -->
+          <button
+            id="burger"
+            type="button"
+            class="relative flex h-10 w-10 items-center justify-center rounded-full border border-neutral-300 dark:border-white/20 lg:hidden"
+            aria-label="Ouvrir le menu"
+            aria-expanded="false"
+            aria-controls="mobile-menu"
+          >
+            <span
+              class="burger-line absolute h-0.5 w-5 -translate-y-1.5 bg-current transition-all duration-300"
+            ></span>
+            <span
+              class="burger-line absolute h-0.5 w-5 bg-current transition-all duration-300"
+            ></span>
+            <span
+              class="burger-line absolute h-0.5 w-5 translate-y-1.5 bg-current transition-all duration-300"
+            ></span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Menu mobile : panneau gris foncé en verre dépoli -->
+    <div
+      id="mobile-menu"
+      class="fixed inset-x-3 top-[4.5rem] z-30 hidden rounded-2xl border border-white/10 bg-neutral-900/70 text-white shadow-2xl backdrop-blur-xl lg:hidden"
+    >
+      <nav class="flex flex-col px-5 py-2" aria-label="Navigation mobile">
+        <a
+          href="#accueil"
+          class="border-b border-white/10 py-3.5 text-sm font-medium"
+          >Accueil</a
+        >
+        <a
+          href="#a-propos"
+          class="border-b border-white/10 py-3.5 text-sm font-medium"
+          >À propos</a
+        >
+        <a
+          href="#competences"
+          class="border-b border-white/10 py-3.5 text-sm font-medium"
+          >Compétences</a
+        >
+        <a
+          href="#outils"
+          class="border-b border-white/10 py-3.5 text-sm font-medium"
+          >Outils</a
+        >
+        <a
+          href="#projets"
+          class="border-b border-white/10 py-3.5 text-sm font-medium"
+          >Projets</a
+        >
+        <a href="#contact" class="py-3.5 text-sm font-semibold text-ciel"
+          >Me contacter</a
+        >
+      </nav>
+    </div>
+
+    <main>
+      <!-- ============ HERO + CHIFFRES ============ -->
+      <section id="accueil" class="relative overflow-hidden pt-24 md:pt-32">
+        <!-- Taches de couleur floues : elles donnent de la matière à l'effet verre des cartes -->
+        <div
+          class="pointer-events-none absolute -left-24 top-24 -z-10 h-72 w-72 rounded-full bg-ciel/30 blur-3xl"
+        ></div>
+        <div
+          class="pointer-events-none absolute -right-20 top-10 -z-10 h-64 w-64 rounded-full bg-ciel/20 blur-3xl"
+        ></div>
+        <div
+          class="pointer-events-none absolute bottom-0 left-1/4 -z-10 h-48 w-96 max-w-full rounded-full bg-ciel/30 blur-3xl"
+        ></div>
+
+        <div class="mx-auto max-w-6xl px-5 md:px-8">
+          <div
+            class="grid items-center gap-8 lg:grid-cols-[1fr_auto] lg:gap-16"
+          >
+            <!-- Photo (seul élément centré sur mobile) -->
+            <div
+              class="hero-in justify-self-center lg:order-last"
+              style="--d: 0ms"
+            >
+              <img
+                src="assets/img/henock.png"
+                alt="Portrait de Henock Mindele"
+                class="h-40 w-40 rounded-full border-4 border-ciel object-cover sm:h-48 sm:w-48 lg:h-60 lg:w-60"
+              />
+            </div>
+
+            <div>
+              <p
+                class="hero-in font-accent text-xl font-semibold text-ciel-dark dark:text-ciel sm:text-2xl"
+                style="--d: 100ms"
+              >
+                Henock Mindele
+              </p>
+              <h1
+                class="hero-in mt-4 text-3xl font-bold leading-tight sm:text-4xl lg:text-5xl"
+                style="--d: 200ms"
+              >
+                Je rends votre marque visible, puis rentable en ligne.
+              </h1>
+              <p
+                class="hero-in mt-5 max-w-xl text-sm leading-relaxed text-neutral-600 dark:text-neutral-400 md:text-base"
+                style="--d: 300ms"
+              >
+                Spécialiste en marketing digital (SMD) et graphiste designer
+                junior à Kinshasa. Je conçois des campagnes publicitaires, des
+                contenus pour les réseaux sociaux et des visuels qui parlent à
+                vos clients.
+              </p>
+              <div class="hero-in mt-7 flex flex-wrap gap-3" style="--d: 400ms">
+                <a
+                  href="#projets"
+                  class="rounded-full bg-ciel px-6 py-3 text-sm font-semibold text-black transition hover:bg-black hover:text-white dark:hover:bg-white dark:hover:text-black"
+                  >Voir mes projets</a
+                >
+                <a
+                  href="#contact"
+                  class="rounded-full border border-black px-6 py-3 text-sm font-semibold transition hover:bg-black hover:text-white dark:border-white dark:hover:bg-white dark:hover:text-black"
+                  >Me contacter</a
+                >
+              </div>
+            </div>
+          </div>
+
+          <!-- Chiffres clés : cartes en verre dépoli -->
+          <div
+            class="mt-14 grid grid-cols-3 gap-2 pb-16 sm:gap-5 md:mt-20 md:pb-24"
+          >
+            <div
+              class="stat rounded-2xl border border-white/60 bg-neutral-200/50 p-3 shadow-sm backdrop-blur-xl dark:border-white/10 dark:bg-white/5 sm:p-5"
+            >
+              <p
+                class="text-[11px] font-medium leading-tight text-neutral-600 dark:text-neutral-400 sm:text-sm"
+              >
+                Projets réalisés
+              </p>
+              <p class="mt-2 text-2xl font-semibold sm:text-3xl">
+                <span class="counter" data-target="15" data-suffix="+">00</span>
+              </p>
+            </div>
+            <div
+              class="stat rounded-2xl border border-white/60 bg-neutral-200/50 p-3 shadow-sm backdrop-blur-xl dark:border-white/10 dark:bg-white/5 sm:p-5"
+            >
+              <p
+                class="text-[11px] font-medium leading-tight text-neutral-600 dark:text-neutral-400 sm:text-sm"
+              >
+                Entreprises accompagnées
+              </p>
+              <p class="mt-2 text-2xl font-semibold sm:text-3xl">
+                <span class="counter" data-target="5" data-suffix="+">00</span>
+              </p>
+            </div>
+            <div
+              class="stat rounded-2xl border border-white/60 bg-neutral-200/50 p-3 shadow-sm backdrop-blur-xl dark:border-white/10 dark:bg-white/5 sm:p-5"
+            >
+              <p
+                class="text-[11px] font-medium leading-tight text-neutral-600 dark:text-neutral-400 sm:text-sm"
+              >
+                Expérience
+              </p>
+              <p class="mt-2 text-2xl font-semibold sm:text-3xl">
+                <span class="counter" data-target="2" data-suffix=" ans"
+                  >00</span
+                >
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ À PROPOS ============ -->
+      <section
+        id="a-propos"
+        class="mx-auto max-w-6xl scroll-mt-16 px-5 py-16 md:px-8 md:py-24"
+      >
+        <h2 class="text-2xl font-bold md:text-3xl">À propos</h2>
+        <div class="mt-3 h-1 w-12 rounded-full bg-ciel"></div>
+
+        <div class="mt-10 grid gap-12 lg:grid-cols-2 lg:gap-16">
+          <div>
+            <p
+              class="text-sm leading-relaxed text-neutral-600 dark:text-neutral-400 md:text-base"
+            >
+              Certifié en marketing digital et formé à la Kadea Academy,
+              j'accompagne les entreprises qui veulent être mieux vues et mieux
+              choisies en ligne. J'analyse d'abord la situation, puis je
+              construis des campagnes et des contenus qui servent un objectif
+              précis : plus de visibilité, plus de messages, plus de clients.
+            </p>
+            <p
+              class="mt-4 text-sm leading-relaxed text-neutral-600 dark:text-neutral-400 md:text-base"
+            >
+              Mon second métier, le design graphique, me permet de livrer des
+              visuels soignés dès le départ. Je suis rigoureux, curieux et je
+              m'adapte vite à chaque secteur et à chaque audience locale.
+            </p>
+
+            <dl
+              class="mt-8 divide-y divide-neutral-200 border-y border-neutral-200 text-sm dark:divide-white/10 dark:border-white/10"
+            >
+              <div class="flex justify-between gap-6 py-3">
+                <dt class="text-neutral-500">Basé à</dt>
+                <dd class="text-right font-medium">Kinshasa, RDC</dd>
+              </div>
+              <div class="flex justify-between gap-6 py-3">
+                <dt class="text-neutral-500">Langues</dt>
+                <dd class="text-right font-medium">Français, Lingala</dd>
+              </div>
+              <div class="flex justify-between gap-6 py-3">
+                <dt class="text-neutral-500">Mode de travail</dt>
+                <dd class="text-right font-medium">
+                  Télétravail ou présentiel
+                </dd>
+              </div>
+              <div class="flex justify-between gap-6 py-3">
+                <dt class="text-neutral-500">Centres d'intérêt</dt>
+                <dd class="text-right font-medium">
+                  Entrepreneuriat, veille tech, voyages
+                </dd>
+              </div>
+            </dl>
+
+            <div class="mt-8 hidden lg:block">
+              <a
+                href="assets/cv/CV-Henock-Mindele.pdf"
+                target="_blank"
+                rel="noopener"
+                class="inline-flex items-center gap-2 rounded-full border border-black px-6 py-3 text-sm font-semibold transition hover:bg-black hover:text-white dark:border-white dark:hover:bg-white dark:hover:text-black"
+              >
+                <svg
+                  class="h-4 w-4"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path
+                    d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"
+                  />
+                  <path d="M14 3v5h5M9 13h6M9 17h6" />
+                </svg>
+                Voir mon CV
+              </a>
+            </div>
+          </div>
+
+          <div class="space-y-10">
+            <div>
+              <h3 class="text-lg font-semibold">Expérience professionnelle</h3>
+              <ol
+                class="mt-5 space-y-6 border-l border-neutral-300 pl-6 dark:border-white/20"
+              >
+                <li class="relative">
+                  <span
+                    class="absolute -left-[29px] top-1.5 h-2.5 w-2.5 rounded-full bg-ciel"
+                  ></span>
+                  <p class="text-xs text-neutral-500">
+                    2025 – 2026 · Talent Services, Kinshasa
+                  </p>
+                  <p class="mt-0.5 font-semibold">
+                    Assistant marketing digital
+                  </p>
+                  <p
+                    class="mt-1 text-sm leading-relaxed text-neutral-600 dark:text-neutral-400"
+                  >
+                    Gestion et animation des réseaux sociaux, création de
+                    visuels et de contenus pour les audiences locales, lancement
+                    et suivi des campagnes publicitaires, veille
+                    concurrentielle.
+                  </p>
+                </li>
+                <li class="relative">
+                  <span
+                    class="absolute -left-[29px] top-1.5 h-2.5 w-2.5 rounded-full bg-ciel"
+                  ></span>
+                  <p class="text-xs text-neutral-500">
+                    2024 – 2025 · Auspice, Kinshasa
+                  </p>
+                  <p class="mt-0.5 font-semibold">Opérateur de saisie</p>
+                  <p
+                    class="mt-1 text-sm leading-relaxed text-neutral-600 dark:text-neutral-400"
+                  >
+                    Rédaction, mise en page et impression de documents
+                    administratifs, numérisation et organisation de dossiers,
+                    usage quotidien de Word, Excel et PowerPoint.
+                  </p>
+                </li>
+              </ol>
+            </div>
+
+            <div>
+              <h3 class="text-lg font-semibold">Diplômes et formations</h3>
+              <ul class="mt-5 space-y-3 text-sm">
+                <li class="flex gap-4">
+                  <span
+                    class="w-10 shrink-0 font-semibold text-ciel-dark dark:text-ciel"
+                    >2026</span
+                  ><span
+                    >Certification en Intelligence Artificielle
+                    <span class="text-neutral-500">· Coursiv</span></span
+                  >
+                </li>
+                <li class="flex gap-4">
+                  <span
+                    class="w-10 shrink-0 font-semibold text-ciel-dark dark:text-ciel"
+                    >2025</span
+                  ><span
+                    >Certification en Numérique
+                    <span class="text-neutral-500">· JA Africa</span></span
+                  >
+                </li>
+                <li class="flex gap-4">
+                  <span
+                    class="w-10 shrink-0 font-semibold text-ciel-dark dark:text-ciel"
+                    >2025</span
+                  ><span
+                    >Bac+2 Expert en Marketing Digital
+                    <span class="text-neutral-500">· Kadea Academy</span></span
+                  >
+                </li>
+                <li class="flex gap-4">
+                  <span
+                    class="w-10 shrink-0 font-semibold text-ciel-dark dark:text-ciel"
+                    >2024</span
+                  ><span
+                    >Certification en bureautique
+                    <span class="text-neutral-500">· CECONTEC</span></span
+                  >
+                </li>
+                <li class="flex gap-4">
+                  <span
+                    class="w-10 shrink-0 font-semibold text-ciel-dark dark:text-ciel"
+                    >2023</span
+                  ><span
+                    >Diplôme d'État, Latin-Philosophie
+                    <span class="text-neutral-500"
+                      >· Institut Kibala</span
+                    ></span
+                  >
+                </li>
+              </ul>
+            </div>
+
+            <div class="lg:hidden">
+              <a
+                href="assets/cv/CV-Henock-Mindele.pdf"
+                target="_blank"
+                rel="noopener"
+                class="inline-flex items-center gap-2 rounded-full border border-black px-6 py-3 text-sm font-semibold transition hover:bg-black hover:text-white dark:border-white dark:hover:bg-white dark:hover:text-black"
+              >
+                <svg
+                  class="h-4 w-4"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path
+                    d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"
+                  />
+                  <path d="M14 3v5h5M9 13h6M9 17h6" />
+                </svg>
+                Voir mon CV
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ COMPÉTENCES ============ -->
+      <section
+        id="competences"
+        class="mx-auto max-w-6xl scroll-mt-16 px-5 py-16 md:px-8 md:py-24"
+      >
+        <h2 class="text-2xl font-bold md:text-3xl">Compétences</h2>
+        <div class="mt-3 h-1 w-12 rounded-full bg-ciel"></div>
+        <div
+          class="mt-6 flex flex-wrap gap-2"
+          role="group"
+          aria-label="Filtrer par catégorie"
+          data-filters
+        >
+          <button
+            type="button"
+            data-filter="all"
+            aria-pressed="true"
+            class="rounded-full border border-ciel bg-ciel px-5 py-2 text-sm font-medium text-black transition"
+          >
+            Tous
+          </button>
+          <button
+            type="button"
+            data-filter="marketing"
+            aria-pressed="false"
+            class="rounded-full border border-neutral-300 px-5 py-2 text-sm font-medium transition hover:border-ciel dark:border-white/20"
+          >
+            Marketing
+          </button>
+          <button
+            type="button"
+            data-filter="design"
+            aria-pressed="false"
+            class="rounded-full border border-neutral-300 px-5 py-2 text-sm font-medium transition hover:border-ciel dark:border-white/20"
+          >
+            Design
+          </button>
+        </div>
+
+        <div class="mt-10 grid gap-5 md:grid-cols-2">
+          <article
+            data-cat="marketing"
+            class="rounded-2xl border border-neutral-200 p-6 dark:border-white/10"
+          >
+            <h3 class="font-semibold">Marketing digital</h3>
+            <ul class="mt-4 flex flex-wrap gap-2 text-sm">
+              <li
+                class="rounded-full border border-neutral-300 px-3.5 py-1 dark:border-white/20"
+              >
+                Campagnes publicitaires
+              </li>
+              <li
+                class="rounded-full border border-neutral-300 px-3.5 py-1 dark:border-white/20"
+              >
+                Gestion des réseaux sociaux
+              </li>
+              <li
+                class="rounded-full border border-neutral-300 px-3.5 py-1 dark:border-white/20"
+              >
+                Rédaction de contenus
+              </li>
+              <li
+                class="rounded-full border border-neutral-300 px-3.5 py-1 dark:border-white/20"
+              >
+                Suivi des performances
+              </li>
+              <li
+                class="rounded-full border border-neutral-300 px-3.5 py-1 dark:border-white/20"
+              >
+                Veille concurrentielle
+              </li>
+            </ul>
+          </article>
+          <article
+            data-cat="design"
+            class="rounded-2xl border border-neutral-200 p-6 dark:border-white/10"
+          >
+            <h3 class="font-semibold">Création et design</h3>
+            <ul class="mt-4 flex flex-wrap gap-2 text-sm">
+              <li
+                class="rounded-full border border-neutral-300 px-3.5 py-1 dark:border-white/20"
+              >
+                Design graphique
+              </li>
+              <li
+                class="rounded-full border border-neutral-300 px-3.5 py-1 dark:border-white/20"
+              >
+                Visuels pour réseaux sociaux
+              </li>
+              <li
+                class="rounded-full border border-neutral-300 px-3.5 py-1 dark:border-white/20"
+              >
+                Création web
+              </li>
+              <li
+                class="rounded-full border border-neutral-300 px-3.5 py-1 dark:border-white/20"
+              >
+                Identité visuelle
+              </li>
+            </ul>
+          </article>
+          <article
+            data-cat="marketing design"
+            class="rounded-2xl border border-neutral-200 p-6 dark:border-white/10"
+          >
+            <h3 class="font-semibold">IA et automatisation</h3>
+            <ul class="mt-4 flex flex-wrap gap-2 text-sm">
+              <li
+                class="rounded-full border border-neutral-300 px-3.5 py-1 dark:border-white/20"
+              >
+                Intelligence artificielle
+              </li>
+              <li
+                class="rounded-full border border-neutral-300 px-3.5 py-1 dark:border-white/20"
+              >
+                Automatisation de tâches
+              </li>
+              <li
+                class="rounded-full border border-neutral-300 px-3.5 py-1 dark:border-white/20"
+              >
+                Gain de productivité
+              </li>
+            </ul>
+          </article>
+          <article
+            data-cat="marketing"
+            class="rounded-2xl border border-neutral-200 p-6 dark:border-white/10"
+          >
+            <h3 class="font-semibold">Bureautique et support</h3>
+            <ul class="mt-4 flex flex-wrap gap-2 text-sm">
+              <li
+                class="rounded-full border border-neutral-300 px-3.5 py-1 dark:border-white/20"
+              >
+                Bureautique avancée
+              </li>
+              <li
+                class="rounded-full border border-neutral-300 px-3.5 py-1 dark:border-white/20"
+              >
+                Saisie et mise en page
+              </li>
+              <li
+                class="rounded-full border border-neutral-300 px-3.5 py-1 dark:border-white/20"
+              >
+                Numérisation de documents
+              </li>
+              <li
+                class="rounded-full border border-neutral-300 px-3.5 py-1 dark:border-white/20"
+              >
+                Support informatique
+              </li>
+            </ul>
+          </article>
+          <article
+            data-cat="marketing design"
+            class="rounded-2xl border border-neutral-200 p-6 dark:border-white/10 md:col-span-2"
+          >
+            <h3 class="font-semibold">Compétences personnelles</h3>
+            <ul class="mt-4 flex flex-wrap gap-2 text-sm">
+              <li
+                class="rounded-full border border-neutral-300 px-3.5 py-1 dark:border-white/20"
+              >
+                Aptitudes relationnelles
+              </li>
+              <li
+                class="rounded-full border border-neutral-300 px-3.5 py-1 dark:border-white/20"
+              >
+                Sens de l'organisation
+              </li>
+              <li
+                class="rounded-full border border-neutral-300 px-3.5 py-1 dark:border-white/20"
+              >
+                Créativité
+              </li>
+              <li
+                class="rounded-full border border-neutral-300 px-3.5 py-1 dark:border-white/20"
+              >
+                Adaptabilité
+              </li>
+              <li
+                class="rounded-full border border-neutral-300 px-3.5 py-1 dark:border-white/20"
+              >
+                Rigueur
+              </li>
+              <li
+                class="rounded-full border border-neutral-300 px-3.5 py-1 dark:border-white/20"
+              >
+                Curiosité
+              </li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <!-- ============ OUTILS ============ -->
+      <section
+        id="outils"
+        class="mx-auto max-w-6xl scroll-mt-16 px-5 py-16 md:px-8 md:py-24"
+      >
+        <h2 class="text-2xl font-bold md:text-3xl">Outils</h2>
+        <div class="mt-3 h-1 w-12 rounded-full bg-ciel"></div>
+        <div
+          class="mt-6 flex flex-wrap gap-2"
+          role="group"
+          aria-label="Filtrer par catégorie"
+          data-filters
+        >
+          <button
+            type="button"
+            data-filter="all"
+            aria-pressed="true"
+            class="rounded-full border border-ciel bg-ciel px-5 py-2 text-sm font-medium text-black transition"
+          >
+            Tous
+          </button>
+          <button
+            type="button"
+            data-filter="marketing"
+            aria-pressed="false"
+            class="rounded-full border border-neutral-300 px-5 py-2 text-sm font-medium transition hover:border-ciel dark:border-white/20"
+          >
+            Marketing
+          </button>
+          <button
+            type="button"
+            data-filter="design"
+            aria-pressed="false"
+            class="rounded-full border border-neutral-300 px-5 py-2 text-sm font-medium transition hover:border-ciel dark:border-white/20"
+          >
+            Design
+          </button>
+        </div>
+
+        <div class="mt-10 grid gap-5 md:grid-cols-2">
+          <article
+            data-cat="marketing"
+            class="rounded-2xl border border-neutral-200 p-6 dark:border-white/10"
+          >
+            <h3 class="font-semibold">Marketing et analyse</h3>
+            <ul class="mt-4 flex flex-wrap gap-2 text-sm">
+              <li
+                class="rounded-full border border-neutral-300 px-3.5 py-1 dark:border-white/20"
+              >
+                Meta Business Suite
+              </li>
+              <li
+                class="rounded-full border border-neutral-300 px-3.5 py-1 dark:border-white/20"
+              >
+                Google Analytics
+              </li>
+              <li
+                class="rounded-full border border-neutral-300 px-3.5 py-1 dark:border-white/20"
+              >
+                Outils IA
+              </li>
+            </ul>
+          </article>
+          <article
+            data-cat="design"
+            class="rounded-2xl border border-neutral-200 p-6 dark:border-white/10"
+          >
+            <h3 class="font-semibold">Design et création web</h3>
+            <ul class="mt-4 flex flex-wrap gap-2 text-sm">
+              <li
+                class="rounded-full border border-neutral-300 px-3.5 py-1 dark:border-white/20"
+              >
+                Adobe Photoshop
+              </li>
+              <li
+                class="rounded-full border border-neutral-300 px-3.5 py-1 dark:border-white/20"
+              >
+                Canva
+              </li>
+              <li
+                class="rounded-full border border-neutral-300 px-3.5 py-1 dark:border-white/20"
+              >
+                Figma
+              </li>
+              <li
+                class="rounded-full border border-neutral-300 px-3.5 py-1 dark:border-white/20"
+              >
+                WordPress
+              </li>
+              <li
+                class="rounded-full border border-neutral-300 px-3.5 py-1 dark:border-white/20"
+              >
+                Elementor
+              </li>
+            </ul>
+          </article>
+          <article
+            data-cat="marketing design"
+            class="rounded-2xl border border-neutral-200 p-6 dark:border-white/10"
+          >
+            <h3 class="font-semibold">Organisation et collaboration</h3>
+            <ul class="mt-4 flex flex-wrap gap-2 text-sm">
+              <li
+                class="rounded-full border border-neutral-300 px-3.5 py-1 dark:border-white/20"
+              >
+                Notion
+              </li>
+              <li
+                class="rounded-full border border-neutral-300 px-3.5 py-1 dark:border-white/20"
+              >
+                Trello
+              </li>
+              <li
+                class="rounded-full border border-neutral-300 px-3.5 py-1 dark:border-white/20"
+              >
+                Slack
+              </li>
+            </ul>
+          </article>
+          <article
+            data-cat="marketing"
+            class="rounded-2xl border border-neutral-200 p-6 dark:border-white/10"
+          >
+            <h3 class="font-semibold">Bureautique et système</h3>
+            <ul class="mt-4 flex flex-wrap gap-2 text-sm">
+              <li
+                class="rounded-full border border-neutral-300 px-3.5 py-1 dark:border-white/20"
+              >
+                Pack Office
+              </li>
+              <li
+                class="rounded-full border border-neutral-300 px-3.5 py-1 dark:border-white/20"
+              >
+                Google Workspace
+              </li>
+              <li
+                class="rounded-full border border-neutral-300 px-3.5 py-1 dark:border-white/20"
+              >
+                Windows 10 / 11
+              </li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <!-- ============ PROJETS (exemples à remplacer) ============ -->
+      <section
+        id="projets"
+        class="mx-auto max-w-6xl scroll-mt-16 px-5 py-16 md:px-8 md:py-24"
+      >
+        <h2 class="text-2xl font-bold md:text-3xl">Projets</h2>
+        <div class="mt-3 h-1 w-12 rounded-full bg-ciel"></div>
+        <div
+          class="mt-6 flex flex-wrap gap-2"
+          role="group"
+          aria-label="Filtrer par catégorie"
+          data-filters
+        >
+          <button
+            type="button"
+            data-filter="all"
+            aria-pressed="true"
+            class="rounded-full border border-ciel bg-ciel px-5 py-2 text-sm font-medium text-black transition"
+          >
+            Tous
+          </button>
+          <button
+            type="button"
+            data-filter="marketing"
+            aria-pressed="false"
+            class="rounded-full border border-neutral-300 px-5 py-2 text-sm font-medium transition hover:border-ciel dark:border-white/20"
+          >
+            Marketing
+          </button>
+          <button
+            type="button"
+            data-filter="design"
+            aria-pressed="false"
+            class="rounded-full border border-neutral-300 px-5 py-2 text-sm font-medium transition hover:border-ciel dark:border-white/20"
+          >
+            Design
+          </button>
+        </div>
+
+        <div class="mt-10 grid gap-6 md:grid-cols-2">
+          <article
+            data-cat="marketing"
+            class="overflow-hidden rounded-2xl border border-neutral-200 transition duration-300 hover:scale-[1.03] hover:border-ciel hover:shadow-xl hover:ring-1 hover:ring-ciel dark:border-white/10"
+          >
+            <div
+              class="flex h-40 items-center justify-center bg-neutral-100 text-ciel-dark dark:bg-neutral-900 dark:text-ciel"
+            >
+              <svg
+                class="h-14 w-14"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.5"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <circle cx="6" cy="12" r="2.5" />
+                <circle cx="18" cy="6" r="2.5" />
+                <circle cx="18" cy="18" r="2.5" />
+                <path d="M8.2 10.8l7.6-3.6M8.2 13.2l7.6 3.6" />
+              </svg>
+            </div>
+            <div class="p-6">
+              <h3 class="font-semibold">Animation des réseaux sociaux</h3>
+              <p
+                class="mt-2 text-sm leading-relaxed text-neutral-600 dark:text-neutral-400"
+              >
+                Calendrier éditorial, visuels et textes adaptés aux audiences
+                locales, suivi des performances des publications.
+              </p>
+              <p class="mt-4 text-xs font-medium text-ciel-dark dark:text-ciel">
+                Meta Business Suite · Canva · Photoshop
+              </p>
+            </div>
+          </article>
+
+          <article
+            data-cat="marketing"
+            class="overflow-hidden rounded-2xl border border-neutral-200 transition duration-300 hover:scale-[1.03] hover:border-ciel hover:shadow-xl hover:ring-1 hover:ring-ciel dark:border-white/10"
+          >
+            <div
+              class="flex h-40 items-center justify-center bg-neutral-100 text-ciel-dark dark:bg-neutral-900 dark:text-ciel"
+            >
+              <svg
+                class="h-14 w-14"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.5"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="M3 17l6-6 4 4 8-8" />
+                <path d="M15 7h6v6" />
+              </svg>
+            </div>
+            <div class="p-6">
+              <h3 class="font-semibold">Campagnes publicitaires</h3>
+              <p
+                class="mt-2 text-sm leading-relaxed text-neutral-600 dark:text-neutral-400"
+              >
+                Ciblage de l'audience, création des annonces, suivi des
+                résultats et ajustements pour améliorer la portée.
+              </p>
+              <p class="mt-4 text-xs font-medium text-ciel-dark dark:text-ciel">
+                Meta Ads · Google Analytics
+              </p>
+            </div>
+          </article>
+
+          <article
+            data-cat="design"
+            class="overflow-hidden rounded-2xl border border-neutral-200 transition duration-300 hover:scale-[1.03] hover:border-ciel hover:shadow-xl hover:ring-1 hover:ring-ciel dark:border-white/10"
+          >
+            <div
+              class="flex h-40 items-center justify-center bg-neutral-100 text-ciel-dark dark:bg-neutral-900 dark:text-ciel"
+            >
+              <svg
+                class="h-14 w-14"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.5"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <rect x="3" y="4" width="18" height="16" rx="2" />
+                <path d="M3 9h18" />
+              </svg>
+            </div>
+            <div class="p-6">
+              <h3 class="font-semibold">Site vitrine d'entreprise</h3>
+              <p
+                class="mt-2 text-sm leading-relaxed text-neutral-600 dark:text-neutral-400"
+              >
+                Un site clair qui présente les services, rassure les visiteurs
+                et facilite la prise de contact.
+              </p>
+              <p class="mt-4 text-xs font-medium text-ciel-dark dark:text-ciel">
+                WordPress · Elementor · Figma
+              </p>
+            </div>
+          </article>
+
+          <article
+            data-cat="design"
+            class="overflow-hidden rounded-2xl border border-neutral-200 transition duration-300 hover:scale-[1.03] hover:border-ciel hover:shadow-xl hover:ring-1 hover:ring-ciel dark:border-white/10"
+          >
+            <div
+              class="flex h-40 items-center justify-center bg-neutral-100 text-ciel-dark dark:bg-neutral-900 dark:text-ciel"
+            >
+              <svg
+                class="h-14 w-14"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.5"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="M12 20h9" />
+                <path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4z" />
+              </svg>
+            </div>
+            <div class="p-6">
+              <h3 class="font-semibold">Visuels et identité de marque</h3>
+              <p
+                class="mt-2 text-sm leading-relaxed text-neutral-600 dark:text-neutral-400"
+              >
+                Logo, couleurs et supports de communication cohérents pour que
+                la marque soit reconnue du premier coup d'œil.
+              </p>
+              <p class="mt-4 text-xs font-medium text-ciel-dark dark:text-ciel">
+                Photoshop · Canva · Figma
+              </p>
+            </div>
+          </article>
+        </div>
+      </section>
+      <!-- ============ ME CONTACTER ============ -->
+      <section
+        id="contact"
+        class="mx-auto max-w-6xl scroll-mt-16 px-5 py-16 md:px-8 md:py-24"
+      >
+        <h2 class="text-2xl font-bold md:text-3xl">Me contacter</h2>
+        <div class="mt-3 h-1 w-12 rounded-full bg-ciel"></div>
+        <p
+          class="mt-6 max-w-xl text-sm leading-relaxed text-neutral-600 dark:text-neutral-400 md:text-base"
+        >
+          Un projet, une question ou une collaboration ? Écrivez-moi, votre
+          message arrive directement dans ma boîte mail.
+        </p>
+
+        <article
+          class="mt-8 rounded-2xl border border-neutral-200 p-6 dark:border-white/10 md:p-8"
+        >
+          <h3 class="font-semibold">Envoyer un message</h3>
+          <form id="contact-form" class="mt-6 space-y-5" novalidate>
+            <div class="grid gap-5 md:grid-cols-2">
+              <div class="space-y-5">
+                <div>
+                  <label for="name" class="text-sm font-medium">Nom</label>
+                  <input
+                    id="name"
+                    name="name"
+                    type="text"
+                    required
+                    autocomplete="name"
+                    placeholder="Votre nom"
+                    class="mt-2 w-full rounded-xl border border-neutral-300 bg-transparent px-4 py-3 text-sm outline-none transition placeholder:text-neutral-400 focus:border-ciel focus:ring-1 focus:ring-ciel dark:border-white/20"
+                  />
+                </div>
+                <div>
+                  <label for="email" class="text-sm font-medium">E-mail</label>
+                  <input
+                    id="email"
+                    name="email"
+                    type="email"
+                    required
+                    autocomplete="email"
+                    placeholder="vous@exemple.com"
+                    class="mt-2 w-full rounded-xl border border-neutral-300 bg-transparent px-4 py-3 text-sm outline-none transition placeholder:text-neutral-400 focus:border-ciel focus:ring-1 focus:ring-ciel dark:border-white/20"
+                  />
+                </div>
+              </div>
+              <div class="flex flex-col">
+                <label for="message" class="text-sm font-medium">Message</label>
+                <textarea
+                  id="message"
+                  name="message"
+                  rows="5"
+                  required
+                  placeholder="Décrivez votre besoin"
+                  class="mt-2 min-h-[8rem] w-full flex-1 resize-none rounded-xl border border-neutral-300 bg-transparent px-4 py-3 text-sm outline-none transition placeholder:text-neutral-400 focus:border-ciel focus:ring-1 focus:ring-ciel dark:border-white/20"
+                ></textarea>
+              </div>
+            </div>
+            <!-- Anti-spam : champ invisible que seuls les robots remplissent -->
+            <input
+              type="text"
+              name="_honey"
+              tabindex="-1"
+              autocomplete="off"
+              class="hidden"
+            />
+
+            <button
+              type="submit"
+              class="rounded-full bg-ciel px-8 py-3 text-sm font-semibold text-black transition hover:opacity-85 disabled:cursor-not-allowed disabled:opacity-60"
+            >
+              Envoyer
+            </button>
+            <p
+              id="form-status"
+              class="text-sm"
+              role="status"
+              aria-live="polite"
+            ></p>
+          </form>
+        </article>
+      </section>
+    </main>
+
+    <!-- ============ FOOTER / CONTACT ============ -->
+    <footer class="bg-neutral-100 dark:bg-neutral-900">
+      <div
+        class="mx-auto grid max-w-6xl gap-10 px-5 py-14 md:grid-cols-2 md:px-8 lg:grid-cols-[1.4fr_1fr_1.2fr] lg:gap-16"
+      >
+        <div>
+          <a
+            href="#accueil"
+            class="font-accent text-xl font-semibold"
+            aria-label="Accueil"
+            >Henock</a
+          >
+          <p
+            class="mt-4 max-w-sm text-sm leading-relaxed text-neutral-600 dark:text-neutral-400"
+          >
+            Un projet à lancer ou une marque à faire connaître ? Écrivez-moi, je
+            vous réponds avec une première proposition.
+          </p>
+
+          <!-- Réseaux sociaux : remplacer les # par les vrais liens -->
+          <ul class="mt-6 flex gap-3" aria-label="Réseaux sociaux">
+            <li>
+              <a
+                href="#"
+                target="_blank"
+                rel="noopener"
+                aria-label="Facebook"
+                class="flex h-10 w-10 items-center justify-center rounded-full border border-neutral-300 transition hover:border-ciel hover:bg-ciel hover:text-black dark:border-white/20"
+              >
+                <svg class="h-4 w-4" viewBox="0 0 24 24" fill="currentColor">
+                  <path
+                    d="M22 12a10 10 0 1 0-11.56 9.88v-6.99H7.9V12h2.54V9.8c0-2.5 1.49-3.89 3.78-3.89 1.09 0 2.24.2 2.24.2v2.46h-1.26c-1.24 0-1.63.77-1.63 1.56V12h2.78l-.44 2.89h-2.34v6.99A10 10 0 0 0 22 12z"
+                  /></svg
+              ></a>
+            </li>
+            <li>
+              <a
+                href="#"
+                target="_blank"
+                rel="noopener"
+                aria-label="Instagram"
+                class="flex h-10 w-10 items-center justify-center rounded-full border border-neutral-300 transition hover:border-ciel hover:bg-ciel hover:text-black dark:border-white/20"
+              >
+                <svg
+                  class="h-4 w-4"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <rect x="2.5" y="2.5" width="19" height="19" rx="5" />
+                  <circle cx="12" cy="12" r="4" />
+                  <circle cx="17.5" cy="6.5" r="1" fill="currentColor" /></svg
+              ></a>
+            </li>
+            <li>
+              <a
+                href="#"
+                target="_blank"
+                rel="noopener"
+                aria-label="YouTube"
+                class="flex h-10 w-10 items-center justify-center rounded-full border border-neutral-300 transition hover:border-ciel hover:bg-ciel hover:text-black dark:border-white/20"
+              >
+                <svg
+                  class="h-4 w-4"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <rect x="2" y="5" width="20" height="14" rx="4" />
+                  <path d="M10 9.5v5l4.5-2.5z" fill="currentColor" /></svg
+              ></a>
+            </li>
+            <li>
+              <a
+                href="#"
+                target="_blank"
+                rel="noopener"
+                aria-label="LinkedIn"
+                class="flex h-10 w-10 items-center justify-center rounded-full border border-neutral-300 transition hover:border-ciel hover:bg-ciel hover:text-black dark:border-white/20"
+              >
+                <svg
+                  class="h-4 w-4"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path
+                    d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"
+                  />
+                  <rect x="2" y="9" width="4" height="12" />
+                  <circle cx="4" cy="4" r="2" /></svg
+              ></a>
+            </li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="font-semibold">Navigation</h3>
+          <ul
+            class="mt-4 space-y-2.5 text-sm text-neutral-600 dark:text-neutral-400"
+          >
+            <li>
+              <a
+                href="#accueil"
+                class="transition hover:text-ciel-dark dark:hover:text-ciel"
+                >Accueil</a
+              >
+            </li>
+            <li>
+              <a
+                href="#a-propos"
+                class="transition hover:text-ciel-dark dark:hover:text-ciel"
+                >À propos</a
+              >
+            </li>
+            <li>
+              <a
+                href="#competences"
+                class="transition hover:text-ciel-dark dark:hover:text-ciel"
+                >Compétences</a
+              >
+            </li>
+            <li>
+              <a
+                href="#outils"
+                class="transition hover:text-ciel-dark dark:hover:text-ciel"
+                >Outils</a
+              >
+            </li>
+            <li>
+              <a
+                href="#projets"
+                class="transition hover:text-ciel-dark dark:hover:text-ciel"
+                >Projets</a
+              >
+            </li>
+            <li>
+              <a
+                href="#contact"
+                class="transition hover:text-ciel-dark dark:hover:text-ciel"
+                >Me contacter</a
+              >
+            </li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="font-semibold">Contact</h3>
+          <ul
+            class="mt-4 space-y-2.5 text-sm text-neutral-600 dark:text-neutral-400"
+          >
+            <li>
+              <a
+                href="mailto:mindelehenock1@gmail.com"
+                class="break-all transition hover:text-ciel-dark dark:hover:text-ciel"
+                >mindelehenock1@gmail.com</a
+              >
+            </li>
+            <li>
+              <a
+                href="tel:+243837217107"
+                class="transition hover:text-ciel-dark dark:hover:text-ciel"
+                >+243 837 217 107</a
+              >
+            </li>
+            <li>Kinshasa, RDC</li>
+          </ul>
+          <a
+            href="assets/cv/CV-Henock-Mindele.pdf"
+            download
+            class="mt-6 inline-block rounded-full bg-ciel px-6 py-3 text-sm font-semibold text-black transition hover:bg-black hover:text-white dark:hover:bg-white dark:hover:text-black"
+            >Télécharger mon CV</a
+          >
+        </div>
+      </div>
+
+      <div class="border-t border-neutral-200 dark:border-white/10">
+        <p class="mx-auto max-w-6xl px-5 py-5 text-xs text-neutral-500 md:px-8">
+          © <span id="year">2026</span> Henock Mindele · Spécialiste en
+          marketing digital
+        </p>
+      </div>
+    </footer>
+
+    <!-- ============ BOUTON WHATSAPP FIXE ============ -->
+    <a
+      id="whatsapp"
+      href="https://wa.me/243837217107?text=Bonjour%20Henock%2C%20je%20vous%20contacte%20depuis%20votre%20portfolio."
+      target="_blank"
+      rel="noopener"
+      aria-label="Discuter sur WhatsApp"
+      class="wa-pulse fixed bottom-5 right-5 z-50 flex h-14 w-14 items-center justify-center rounded-full bg-[#25D366] text-white shadow-xl transition hover:scale-110 md:bottom-7 md:right-7"
+    >
+      <svg
+        class="h-7 w-7"
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="2"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+      >
+        <path d="M3 21l1.65-3.8a9 9 0 1 1 3.4 2.9L3 21" />
+        <path
+          d="M9 10a.5.5 0 0 0 1 0V9a.5.5 0 0 0-1 0v1a5 5 0 0 0 5 5h1a.5.5 0 0 0 0-1h-1a.5.5 0 0 0 0 1"
+        />
+      </svg>
+    </a>
+
+    <script src="js/main.js"></script>
+  </body>
+</html>
